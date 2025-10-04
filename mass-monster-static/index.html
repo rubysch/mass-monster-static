@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mass Monster • iPhone Training & Nutrition</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Mass Monster • iPhone Training & Nutrition</h1>
+      <div class="small">Light-only • EN UI • Exercise names EN + HE</div>
+    </header>
+
+    <div class="top-tabs">
+      <button id="tab-workouts" class="tab">Workouts</button>
+      <button id="tab-nutrition" class="tab inactive">Nutrition</button>
+    </div>
+
+    <div id="workouts" class="section">
+      <div class="sub-tabs">
+        <button data-stage="beginner" class="tab">Beginner (Now)</button>
+        <button data-stage="advanced" class="tab inactive">Advanced (4m)</button>
+        <button data-stage="pro" class="tab inactive">Pro (12m+)</button>
+      </div>
+      <div id="days"></div>
+    </div>
+
+    <div id="nutrition" class="section" style="display:none;">
+      <div class="card">
+        <h3>Nutrition (2 meals / day)</h3>
+        <div class="p">Target: ~2000 kcal, ~200g protein.<br>Chicken/Turkey/Lean beef + Rice/Pasta/Sweet potato + Salad + Tahini/Olive oil.<br><span class="small">No eggs/fish/avocado/eggplant.</span></div>
+      </div>
+    </div>
+
+    <footer class="footer">Built for iPhone • Light-only • Zero-build static site</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
